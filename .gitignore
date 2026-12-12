@@ -1,0 +1,43 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+
+# LaTeX intermediates (keep .bbl: venues often need it)
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.blg
+*.toc
+
+# Weights / bulky binaries
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.gguf
+*.npz
+*.npy
+*.pkl
+*.parquet
+*.tar.gz
+
+# Static-site build output
+_site/
+.jekyll-cache/
+.sass-cache/
+node_modules/
