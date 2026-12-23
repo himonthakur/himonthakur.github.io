@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+__author__ = "Himon Thakur"
+__copyright__ = "Copyright 2026, Himon Thakur"
+__credits__ = ["Himon Thakur"]
+__license__ = "Apache 2.0"
+__version__ = "0.0.1"
+__maintainer__ = "Himon Thakur"
+__email__ = "hthakur@uccs.edu"
+__status__ = "prototype"
+-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himon's Website</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a href="posts.html">Posts</a>
+        <a href="tinbox.html">Tinbox</a>
+    </nav>
+    
+    
+    <main>
+        
+        <h2>টিনের বাক্স</h2>
+
+
+        <p>
+            <a href="../index.html">Return Home</a>
+        </p>
+    </main>
+
+    <script type="text/javascript">
+        const rot13 = (message) => {
+            const alpha = 'abcdefghijklmnopqrstuvwxyzabcdefghijklmABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLM';
+            return message.replace(/[a-z]/gi, letter => alpha[alpha.indexOf(letter) + 13]);
+        }
+        var e_is_shown = false;
+        document.getElementById('iemail').addEventListener("click", function(){
+            let demail = document.getElementById('demail');
+            let msg = "naqerw.xnecngul" + "@" + "tznvy.pbz<oe>V'z fbeel ohg V trg jnl gbb zhpu rznvy naq vg vf birejuryzvat. V bayl znantr gb ercyl gb ~1% bs vg, naq vs jr qba'g xabj rnpu bgure crefbanyyl, vg vf n ybg pybfre gb 0%. Cyrnfr qba'g \"gnxr lbhe fubg\", naq fbeel :("
+            demail.innerHTML = rot13(msg);
+            demail.style.opacity = e_is_shown ? 0 : 1;
+            e_is_shown = !e_is_shown;
+        })
+    </script>
+
+    <footer>
+        <hr>
+        <p style="text-align: center; color: #666; font-size: 0.8em;">&copy; 2026 Himon Thakur</p>
+    </footer>
+</body>
+</html>
